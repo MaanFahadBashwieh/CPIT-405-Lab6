@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: none;
+}
+
+#like-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#dislike-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+.comment-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#comment-input {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#submit-comment, #reset-btn {
+    background-color: #007BFF;
+    color: white;
+}
+
+#reset-btn {
+    background-color: #555;
+}
+
+.comments-display ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.comments-display li {
+    background-color: #eee;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
